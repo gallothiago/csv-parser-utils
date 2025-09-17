@@ -1,0 +1,13 @@
+# Pastas de ambiente virtual
+.venv/
+.venv-teste/
+
+# Pastas de builds e cache
+__pycache__/
+dist/
+.pytest_cache/
+build/
+
+# Arquivos de IDE e específicos do SO
+.vscode/
+.DS_Store
